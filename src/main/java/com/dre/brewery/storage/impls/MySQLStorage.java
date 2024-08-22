@@ -22,11 +22,11 @@ import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.Collection;
-import java.util.Collections;
 import java.util.List;
 import java.util.UUID;
 
-// I don't write the best SQL, but I did my best ¯\_(ツ)_/¯ - Jsinco
+// I don't write the greatest SQL, but I did my best ¯\_(ツ)_/¯ - Jsinco
+@SuppressWarnings("Duplicates") // Dupe code from SQLiteStorage
 public class MySQLStorage extends DataManager {
 
     private static final String URL = "jdbc:mysql://";

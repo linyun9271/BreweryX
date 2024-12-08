@@ -37,7 +37,7 @@ public class ConfigDistortWord extends OkaeriConfig {
     private String replace;
     private String to;
     private String pre;
-    private boolean match;
-    private int alcohol;
-    private int percentage;
+    private Boolean match;
+    private Integer alcohol;
+    private Integer percentage;
 }

@@ -21,5 +21,11 @@
 package com.dre.brewery.recipe;
 
 public interface DebuggableItem {
+
     String getDebugID();
+
+    default String debug() {
+        return getDebugID();
+    }
+
 }
